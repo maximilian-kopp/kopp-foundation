@@ -78,4 +78,4 @@ Photographs and event graphics below are from the [Kopp Foundation for Diabetes 
 ## Contact
 
 - **Website:** [koppfoundation.org](https://www.koppfoundation.org)
-- **Founder:** Maximilian Kopp — [maxkopp2030@gmail.com](mailto:maxkopp2030@gmail.com) | mbk6@rice.edu | [maxkopptech.com](https://www.maxkopptech.com) | [LinkedIn](https://www.linkedin.com/in/maxkopp)
+- **Founder:** Maximilian Kopp — [kfd@koppfoundation.org](mailto:kfd@koppfoundation.org) | [maxkopptech.com](https://www.maxkopptech.com) | [LinkedIn](https://www.linkedin.com/in/maxkopp)
